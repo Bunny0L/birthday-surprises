@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Learning Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo">LMS</div>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Courses</a>
+            <a href="#">About</a>
+            <a href="/login" class="btn-login">Login</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Online Learning Management System</h1>
+        <p>Learn new skills anytime, anywhere with expert-led courses</p>
+        <a href="/login" class="btn-primary">Get Started</a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <h3>📚 Online Courses</h3>
+            <p>Access high-quality learning materials anytime.</p>
+        </div>
+        <div class="feature-card">
+            <h3>📈 Track Progress</h3>
+            <p>Monitor your learning journey and achievements.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🎓 Certifications</h3>
+            <p>Earn certificates after course completion.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Online Learning Management System | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
